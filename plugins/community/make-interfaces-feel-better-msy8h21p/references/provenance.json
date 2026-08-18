@@ -1,0 +1,18 @@
+{
+  "candidateId": "426b43c4-ba2a-4e4d-81f7-0dc1f9869673",
+  "projectId": "4c22edf8-52a7-4b7a-9069-5ff9a5dc4234",
+  "runId": "c61600ae-319e-48e7-9a39-2dbe13319fc7",
+  "conversationId": "daa8a629-7256-40fb-a25a-79d3b4b8f86d",
+  "provenance": {
+    "summary": "Detected from https://github.com/jakubkrehel/make-interfaces-feel-better/blob/main/skills/make-interfaces-feel-better/SKILL.md after a successful run.",
+    "detectedAt": 1787030919068
+  },
+  "sourceRefs": [
+    {
+      "kind": "url",
+      "value": "https://github.com/jakubkrehel/make-interfaces-feel-better/blob/main/skills/make-interfaces-feel-better/SKILL.md",
+      "label": "https://github.com/jakubkrehel/make-interfaces-feel-better/blob/main/skills/make-interfaces-feel-better/SKILL.md",
+      "reason": "Referenced repository or plugin-like URL."
+    }
+  ]
+}
